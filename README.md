@@ -22,6 +22,4 @@
 
 <img width="1062" height="825" alt="Screenshot 2026-10-24 140106" src="https://github.com/user-attachments/assets/740ad1ce-35e8-4802-848a-d2e1abb3f04c" />
 
-<img width="900" height="710" alt="introduction_to_cip" src="https://github.com/user-attachments/assets/3d39fe62-263e-4364-8428-4417a3e2c17f" />
-
 <img width="1064" height="828" alt="Screenshot 2026-01-08 085850" src="https://github.com/user-attachments/assets/ffc22d55-5f26-45d7-8fe7-63ddd8b931ab" />
